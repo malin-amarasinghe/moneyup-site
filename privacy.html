@@ -62,7 +62,7 @@
       <table class="stack why">
         <thead><tr><th scope="col">Data</th><th scope="col">Details</th><th scope="col">Why</th></tr></thead>
         <tbody>
-          <tr><td>Google account details</td><td>Your email address, first and last name and your Google account ID, which Google shares when you sign in. Our sign-in provider also keeps the other basic profile details Google sends at sign-in, such as the web address of your Google profile picture. We do not show or use that picture.</td><td>To create your account, sign you in and recognise you on a new phone.</td></tr>
+          <tr><td>Google account details</td><td>Your email address, first and last name and your Google account ID, which Google shares when you sign in. Our sign-in provider also keeps the other basic profile details Google sends at sign-in, including the web address (link) of your Google profile picture. We never show or use your Google profile picture. It is not the photo you can add in the app (see section 3).</td><td>To create your account, sign you in and recognise you on a new phone.</td></tr>
           <tr><td>Profile</td><td>Your nickname and the name you show in the app. You can change them in Profile.</td><td>To greet you and label your account.</td></tr>
           <tr><td>Challenges and vaults</td><td>The names you give your challenges and vaults, targets, days, start and end dates, the notes you save in, the boxes and their amounts.</td><td>To run your savings challenges.</td></tr>
           <tr><td>Your saving history</td><td>Each tick, part-save, swap, catch-up and undo, with its date and time, plus the streaks and badges they earn and in-app messages about them (for example "Badge unlocked").</td><td>To work out your totals, streaks and badges, and to keep a history that cannot be quietly changed.</td></tr>
@@ -77,7 +77,7 @@
     <section class="card" id="phone" aria-labelledby="phone-h">
       <h2 id="phone-h">3. What stays on your phone</h2>
       <ul>
-        <li><strong>Your profile photo.</strong> It is copied into the app's private folder on your phone. It is never uploaded or synced.</li>
+        <li><strong>Your profile photo.</strong> This is the photo you choose yourself in the app, from your phone's gallery. It is copied into the app's private folder on your phone and never leaves it: it is never uploaded or synced, and it is not your Google profile picture.</li>
         <li><strong>Your app PIN.</strong> We keep only a salted hash of it (not the PIN itself) in Android's secure storage on your phone. Your PIN never leaves the phone.</li>
         <li><strong>Reminders.</strong> Daily reminders and streak alerts are scheduled on your phone. We do not use push notification services.</li>
         <li><strong>Backup files.</strong> "Export my data" saves a file to a folder you choose. We do not receive a copy.</li>
@@ -99,7 +99,8 @@
 
     <section class="card" id="where" aria-labelledby="where-h">
       <h2 id="where-h">5. Where your data is stored</h2>
-      <p>Your account data is stored with our database provider, Supabase, in its Singapore region. Some of our service providers (listed below) may process data in other countries, including the United States. When data travels between your phone and these services it is encrypted (HTTPS).</p>
+      <p>Your account data is stored with our database provider, Supabase, in its Singapore region. Some of our service providers (listed below) may process data in other countries, including the United States.</p>
+      <p>Each provider processes data under its own data processing terms, with appropriate safeguards for international transfers (such as standard contractual clauses). All traffic between your phone and these services is encrypted (HTTPS).</p>
     </section>
 
     <section class="card" id="providers" aria-labelledby="providers-h">
@@ -112,7 +113,7 @@
           <tr><td>Google (Google Sign-In)</td><td>Lets you sign in with your Google account</td><td>Your Google account details</td></tr>
           <tr><td>Google Play Billing</td><td>Takes payment when you buy a challenge</td><td>Your purchase and payment, under Google's own terms and privacy policy</td></tr>
           <tr><td>RevenueCat</td><td>Confirms Google Play purchases and tells our server what you own</td><td>Your MoneyUp account ID (a random ID, not your email) and your purchase details from Google Play</td></tr>
-          <tr><td>Sentry (only if crash reporting is turned on in your app version)</td><td>Crash reports</td><td>Details of the crash, your device model, Android version and app version. We remove user details, and do not send your email or IP address.</td></tr>
+          <tr><td>Sentry (crash reporting; we decide for each app version whether it is on, and say so in the Data safety section of the app's Google Play listing)</td><td>Crash reports</td><td>Details of the crash, your device model, Android version and app version. We remove user details, and do not send your email or IP address.</td></tr>
         </tbody>
       </table>
       <p>We may also share data if the law requires it, for example to answer a valid court order.</p>
@@ -135,8 +136,8 @@
         <li>We keep your account data while your account exists.</li>
         <li>When you delete your account, it is hidden at once. If you sign in again within 30 days, it comes back unchanged.</li>
         <li>After 30 days, a nightly job deletes your account and all its data from our database, including your purchase records with us.</li>
-        <li>After that, we keep only a log line saying that an account was deleted, with its random account ID and no name or email.</li>
-        <li>Copies in our hosting provider's backups may remain for up to 7 days until they are overwritten. Server logs are kept for a short time by our hosting provider.</li>
+        <li>After that, we keep only a log entry saying that an account was deleted, with its random account ID and no name or email, for 12 months.</li>
+        <li>Copies in our hosting provider's backups may remain for up to 7 days until they are overwritten. Server logs (which can include IP addresses) are kept by our hosting provider for up to 7 days.</li>
         <li>Google Play and RevenueCat keep their own purchase records under their own policies.</li>
       </ul>
       <p>See <a href="delete-account.html">Delete your account</a> for the steps.</p>
